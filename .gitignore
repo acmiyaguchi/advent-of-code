@@ -1,2 +1,11 @@
 input.txt
 node_modules/
+
+# CHICKEN egg build artifacts
+lib/chicken/**/*.so
+lib/chicken/**/*.o
+lib/chicken/**/*.c
+lib/chicken/**/*.link
+lib/chicken/**/*.import.scm
+lib/chicken/**/*.build.sh
+lib/chicken/**/*.install.sh

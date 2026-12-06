@@ -1,0 +1,7 @@
+((synopsis "Fetch and cache Advent of Code puzzle inputs")
+ (author "Anthony Miyaguchi")
+ (license "MIT")
+ (category misc)
+ (version "0.1.0")
+ (dependencies http-client openssl)
+ (components (extension aoc)))
